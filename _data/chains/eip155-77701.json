@@ -1,0 +1,20 @@
+{
+  "name": "RepublicAI Testnet",
+  "chain": "RAI",
+  "rpc": [
+    "https://evm-rpc.republicai.io"
+  ],
+  "features": [{ "name": "EIP155" }, { "name": "EIP1559" }],
+  "faucets": [],
+  "nativeCurrency": {
+    "name": "RAI",
+    "symbol": "RAI",
+    "decimals": 18
+  },
+  "infoURL": "https://republicai.io",
+  "shortName": "rai-testnet",
+  "chainId": 77701,
+  "networkId": 77701,
+  "slip44": 60,
+  "explorers": []
+}
